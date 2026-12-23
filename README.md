@@ -70,7 +70,7 @@ Use the default for a service account key:
 
 ```sh
 $ wrench --credentials_file=/path/to/service-account.json create --directory ./_examples
-```
+``s`
 
 Use `authorized_user` for a user credentials file that contains a refresh token:
 
